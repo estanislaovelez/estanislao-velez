@@ -1,16 +1,6 @@
 # Estanislao Velez
 
-**Financial Systems Architect | Data & Process Automation Engineer**
-
 [LinkedIn](https://www.linkedin.com/in/estanislao-velez1/) | [Email](mailto:velez.estanislao@gmail.com)
-
-## Executive Summary
-
-I bridge the gap between **Finance/Accounting domain expertise** and **Data & Automation Engineering**. I specialize in designing scalable ERP integrations (SAP Business One), cloud data pipelines (BigQuery), and AI-driven approval workflows that eliminate manual bottlenecks and ensure financial accuracy.
-
-* **Total Monthly Time Saved:** **940+ hours/month** (\~11,280+ hours/year) across production systems.
-
-* **Core Stack:** SAP Business One (API & Add-ons), Google Cloud Platform (BigQuery), Python, SQL, Jira Service Management, OpenAI API, OCR Tools, n8n / Workato / Integration Platforms.
 
 ## Featured Projects
 
@@ -18,11 +8,11 @@ I bridge the gap between **Finance/Accounting domain expertise** and **Data & Au
 
 **Impact:** \~220 hours saved/month | **Scale:** 3,000+ contractors paid monthly | **Status:** Production
 
-* **The Challenge:** The organization relied on a fragmented internal legacy tool to manage monthly payouts for 3,000 individual contractors, creating massive operational overhead and reconciliation risks.
+* **The Challenge:** The organization relied on a fragmented internal legacy tool to manually manage monthly payouts for 3,000 individual contractors, creating massive operational overhead and reconciliation risks.
 
-* **The Solution:** Architected and co-built a suite of custom workflows directly inside SAP Business One to replace the legacy tool, automating batch payment preparation, validation, and settlement.
+* **The Solution:** Designed and co-built a suite of custom workflows directly inside SAP Business One to replace the legacy tool, automating batch payment preparation, validation, and settlement.
 
-* **My Role:** Lead Architect & Developer (designed system abstraction, led the engineering team, and contributed directly to the build).
+* **My Role:** Lead Design & developer (designed system abstraction, led the engineering team, and contributed directly to the build).
 
 * **Tech Stack:** `SAP B1 API`, `SAP B1 Add-ons`, `Python`, `BigQuery`, `Automation Platforms`
 
@@ -34,7 +24,7 @@ I bridge the gap between **Finance/Accounting domain expertise** and **Data & Au
 
 * **The Solution:** Replaced the spreadsheet process with an automated Jira-driven validation workflow. A pre-processing engine audits hours, rates, and billing rules, automatically raising control flags for exceptions. Once approved, proformas are automatically generated in SAP.
 
-* **My Role:** Solo Architect & Developer (designed and built end-to-end).
+* **My Role:** Solo Designer & Developer (designed and built end-to-end).
 
 * **Tech Stack:** `Python`, `SAP API`, `Jira`, `Integration Platforms`
 
@@ -53,9 +43,9 @@ flowchart LR
 
 * **The Challenge:** Finance teams spent hours daily downloading bank statements across multiple entities, formatting data, and manually matching incoming customer payments in SAP.
 
-* **The Solution:** Built an automated daily pipeline to extract bank statements via the Wells Fargo API, normalize the data in BigQuery, and ingest it into SAP across all financial entities. Applied accounting logic to automatically match and register incoming payments for known customers.
+* **The Solution:** Automated daily pipeline to extract bank statements via the Wells Fargo API, normalize the data in BigQuery, and ingest it into SAP across all financial entities. Applied accounting logic to automatically match and register incoming payments for known customers.
 
-* **My Role:** Lead Architect (designed the data abstraction, led the build team, and defined financial matching rules).
+* **My Role:** Lead the team, took finance-relevant decisions.
 
 * **Tech Stack:** `Wells Fargo API`, `Python`, `BigQuery`, `SAP`, `Automation Platforms`
 
@@ -75,7 +65,7 @@ flowchart LR
 
 * **The Solution:** Partnered with HR to deploy a self-service portal where employees can calculate and simulate available vacation days. Submissions trigger a Jira workflow powered by AI/business logic that auto-approves standard requests or routes edge cases to a human manager.
 
-* **My Role:** Solo Architect & Developer (designed and built end-to-end).
+* **My Role:** Lead Design & Developer (designed and built end-to-end).
 
 * **Tech Stack:** `SQL`, `Python`, `AppSheet`, `Jira API`, `OpenAI API`
 
@@ -87,7 +77,7 @@ flowchart LR
 
 * **The Solution:** Engineered a centralized data enrichment layer in BigQuery that merges 4+ credit card data sources with 5+ internal enrichment tables. The pipeline normalizes merchant data, classifies expenses automatically, posts entries to SAP, and performs auto-reconciliation.
 
-* **My Role:** Lead Architect (designed system abstraction and led the engineering team).
+* **My Role:** Lead Design and participated in development (designed system abstraction and led the engineering team).
 
 * **Tech Stack:** `Google Cloud Platform`, `BigQuery`, `APIs`, `SAP`, `Automation Platforms`
 
@@ -107,7 +97,7 @@ flowchart LR
 
 * **The Solution:** Built an AI-powered self-checkout desk on Jira Service Management. Employees upload receipts, which are parsed via OCR and evaluated by an LLM against company policy to handle both pre-approved expenses and on-demand approval workflows.
 
-* **My Role:** Lead Architect (designed abstraction, led the team, fine-tuned AI prompts/models, and drove stack selection).
+* **My Role:** Lead Design (designed abstraction, led the team, fine-tuned AI prompts/models, and drove stack selection).
 
 * **Tech Stack:** `Jira Service Management API`, `OpenAI API`, `AWS Textract (OCR)`
 
@@ -127,6 +117,8 @@ flowchart LR
 
 * **The Solution:** Integrated Jira with SAP so incoming vendor invoices are automatically routed to the responsible business area for rapid one-click approval, syncing approved invoices directly into SAP for payment.
 
+* **My Role:** Lead Design
+  
 * **Tech Stack:** `SAP`, `Jira`, `Integration Platforms`
 
 ### 8. Enterprise Financial & Operational ETL Pipelines
